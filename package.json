@@ -1,0 +1,15 @@
+{
+  "name": "login-checker",
+  "version": "1.0.0",
+  "description": "Login Checker System - Educational tool for SQL Injection vulnerabilities",
+  "scripts": {
+    "start": "echo 'Use one of: npm run dev (recommended) | npm run dev:vulnerable | npm run dev:secure | npm run frontend'",
+    "dev": "echo 'To run all services simultaneously, open 3 terminals and run: npm run dev:vulnerable, npm run dev:secure, npm run frontend'",
+    "dev:vulnerable": "cd backend && npm run start:vulnerable",
+    "dev:secure": "cd backend && npm run start:secure",
+    "frontend": "cd frontend && npm start",
+    "test": "npm run test:vulnerable && npm run test:secure",
+    "test:vulnerable": "cd backend/vulnerable && npm start &",
+    "test:secure": "cd backend/secure && npm start &"
+  }
+}

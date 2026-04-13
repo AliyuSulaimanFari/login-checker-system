@@ -1,0 +1,1 @@
+// IDS Log File[2026-04-09T16:35:05.727Z] IP: ::1 - SQL Injection attempt in admin login: {"username":"admin' --","password":"anything"}

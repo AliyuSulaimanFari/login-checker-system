@@ -1,0 +1,12 @@
+{
+  "name": "login-checker-backend",
+  "version": "1.0.0",
+  "description": "Backend servers for Login Checker",
+  "scripts": {
+    "start:vulnerable": "cd vulnerable && npm start",
+    "start:secure": "cd secure && npm start",
+    "start": "cd vulnerable && npm start",
+    "dev:vulnerable": "cd vulnerable && npm start",
+    "dev:secure": "cd secure && npm start"
+  }
+}
