@@ -77,10 +77,27 @@ cd frontend
 npm run start
 ```
 
+Alternatively, start both backends together from the backend root:
+```bash
+cd backend
+./start-all.sh
+```
+
+Or simply run:
+```bash
+cd backend
+npm start
+```
+
 ### Access the Application
 - Frontend: http://localhost:3000
 - Vulnerable Backend: http://localhost:3001
 - Secure Backend: http://localhost:3002
+
+### Using Both Modes
+- Open the frontend and select either `Vulnerable` or `Secure` on the home page.
+- The selected mode is saved in `localStorage` and used by register/login flows.
+- Ensure both backend servers are running if you want to switch between modes without restarting the app.
 
 ## Testing SQL Injection
 

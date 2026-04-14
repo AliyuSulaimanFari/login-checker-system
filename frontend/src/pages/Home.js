@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { Link } from 'react-router-dom';
 
 function Home() {
-  const [version, setVersion] = useState('vulnerable');
+  const [version, setVersion] = useState(() => localStorage.getItem('version') || 'vulnerable');
 
   const handleVersionChange = (e) => {
     setVersion(e.target.value);
